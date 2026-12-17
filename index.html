@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecosistema Formación Pisco - Mioceno</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>FORMACIÓN PISCO - MIOCENO</h1>
+        <p class="info">
+            Mueve el cursor para interactuar con la fauna • Haz clic para generar corrientes marinas
+        </p>
+
+        <div class="audio-controls">
+            <button id="btnAudio" type="button">▶ Reproducir audio</button>
+            <span id="estadoAudio" class="audio-status">Audio detenido</span>
+            <div class="meter" aria-hidden="true">
+                <span id="barraGraves"></span>
+                <span id="barraMedios"></span>
+                <span id="barraAgudos"></span>
+            </div>
+        </div>
+    </header>
+
+    <audio id="audioPisco" src="Audio/ambiente-pisco.mp3" loop preload="auto"></audio>
+
+    <canvas id="miCanvas" width="800" height="400">
+        Tu navegador no soporta HTML5 Canvas.
+    </canvas>
+
+    <div class="legend">
+        <span class="badge">🦈 Carcharocles megalodon (Cada 1 min - alternado)</span>
+        <span class="badge">🐋 Livyatan melvillei (Cada 1 min - alternado)</span>
+        <span class="badge">🦷 Odobenocetops (Cetáceo con colmillo)</span>
+        <span class="badge">🦥 Thalassocnus (Perezoso acuático)</span>
+        <span class="badge">🐟 Cardumen (Huye del cursor)</span>
+        <span class="badge">🐚 Erizos, Estrellas y Almejas</span>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
